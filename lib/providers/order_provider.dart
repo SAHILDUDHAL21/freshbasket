@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import '../data/models/cart_item.dart';
 import '../data/models/order_model.dart';
-import 'cart_provider.dart';
 
 class OrderProvider with ChangeNotifier {
   final List<OrderModel> _orders = [];

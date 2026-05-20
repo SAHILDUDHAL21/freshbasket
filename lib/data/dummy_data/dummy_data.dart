@@ -2,7 +2,7 @@ import '../models/product_model.dart';
 
 class DummyData {
   static final List<String> categories = [
-    'Fruits', 'Vegetables', 'Dairy', 'Snacks', 'Beverages', 'Bakery'
+    'Fruits', 'Vegetables', 'Dairy', 'Snacks', 'Beverages', 'Bakery', 'Staples'
   ];
 
   static final List<ProductModel> popularProducts = [
@@ -44,7 +44,7 @@ class DummyData {
       price: 5.50,
       discount: 5,
       imageUrl: 'https://images.unsplash.com/photo-1627485937980-221c88ce04ea?auto=format&fit=crop&w=300&q=80',
-      category: 'Bakery',
+      category: 'Staples',
     ),
     ProductModel(
       id: '6',
@@ -84,7 +84,7 @@ class DummyData {
       price: 4.50,
       discount: 5,
       imageUrl: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=300&q=80',
-      category: 'Dairy',
+      category: 'Staples',
     ),
     ProductModel(
       id: '11',
@@ -92,7 +92,7 @@ class DummyData {
       price: 3.00,
       discount: 0,
       imageUrl: 'https://images.unsplash.com/photo-1587049352847-4d4b122045ab?auto=format&fit=crop&w=300&q=80',
-      category: 'Bakery',
+      category: 'Staples',
     ),
     ProductModel(
       id: '12',
@@ -108,7 +108,7 @@ class DummyData {
       price: 6.00,
       discount: 20,
       imageUrl: 'https://images.unsplash.com/photo-1586201375761-83865001e8ac?auto=format&fit=crop&w=300&q=80',
-      category: 'Vegetables',
+      category: 'Staples',
     ),
   ];
 }

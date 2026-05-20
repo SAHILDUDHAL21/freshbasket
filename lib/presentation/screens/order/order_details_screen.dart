@@ -57,7 +57,7 @@ class OrderDetailsScreen extends StatelessWidget {
                 children: order != null
                     ? order.products.map((p) => Column(
                           children: [
-                            _buildItemRow(p.product.name, 'x${p.quantity}', '₹${(p.product.price * p.quantity).toStringAsFixed(2)}'),
+                            _buildItemRow(p.product.name, 'x${p.quantity}', '₹${((p.product.price * (1 - p.product.discount / 100)) * p.quantity).toStringAsFixed(2)}'),
                             const Divider(height: 1),
                           ],
                         )).toList()

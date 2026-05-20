@@ -1,12 +1,6 @@
 import 'package:flutter/material.dart';
+import '../data/models/cart_item.dart';
 import '../data/models/product_model.dart';
-
-class CartItem {
-  final ProductModel product;
-  int quantity;
-
-  CartItem({required this.product, this.quantity = 1});
-}
 
 class CartProvider with ChangeNotifier {
   final Map<String, CartItem> _items = {};

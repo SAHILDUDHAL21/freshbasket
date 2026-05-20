@@ -34,7 +34,7 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: 32),
             _buildProfileMenu(Icons.person_outline, 'Edit Profile'),
             _buildProfileMenu(Icons.location_on_outlined, 'Saved Addresses'),
-            _buildProfileMenu(Icons.receipt_long_outlined, 'Order History', onTap: () {}),
+            _buildProfileMenu(Icons.receipt_long_outlined, 'Order History', onTap: () => Navigator.pushNamed(context, AppRoutes.history)),
             _buildProfileMenu(Icons.settings_outlined, 'Settings'),
             _buildProfileMenu(Icons.help_outline, 'Help & Support'),
             const SizedBox(height: 32),

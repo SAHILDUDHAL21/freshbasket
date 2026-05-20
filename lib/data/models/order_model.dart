@@ -1,4 +1,4 @@
-import '../../providers/cart_provider.dart';
+import 'cart_item.dart';
 
 class OrderModel {
   final String id;
